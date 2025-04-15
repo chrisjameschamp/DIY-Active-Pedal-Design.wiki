@@ -35,8 +35,10 @@ Most components are sourced from [McMaster-Carr](https://www.mcmaster.com/) or A
 
 ## Tools Required
 
-| **Tool**                  | **Purpose**                                |
-|---------------------------|--------------------------------------------|
-| Soldering Iron            | Wiring connectors and servo leads          |
-| Metric Hex Driver Set     | M2.5, M3, M4, M5, M6 screw installation    |
-| Phillips Screw Driver     | Varies Phillips screws on servos and PSU   |
+| **Tool**                | **Purpose**                               | **Suggested Link**               | **Notes** |
+|-------------------------|-------------------------------------------|----------------------------------|-----------|
+| Soldering Iron          | Wiring connectors and servo leads         | [Amazon](https://a.co/d/bx8bIW9) |           |
+| Metric Hex Driver Set   | Installing M2.5, M3, M4, M5, M6 screws     | [Amazon](https://a.co/d/4pMsKvy) | Recommended to use a set with **ball ends** — makes certain angles easier to access |
+| Phillips Screwdriver    | Used on servo terminals and PSU hardware  | [Amazon](https://a.co/d/51JuKkx) |           |
+| Wire Cutter / Stripper  | Cutting and sizing various wire gauges    | [Amazon](https://a.co/d/bDq0bsw) |           |
+| Wire Crimpers           | Crimping spade connectors for PSU wiring  | [Amazon](https://a.co/d/4IQGzi9) |           |
