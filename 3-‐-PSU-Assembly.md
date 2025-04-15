@@ -142,6 +142,4 @@ The rear panel (IO cover) secures the IEC and PCIe connectors in place.
 
 ---
 
-## ✅ Done!
-
-Congratulations — you've successfully completed the power supply assembly!
+✅ Congratulations — you've successfully completed the power supply assembly!
