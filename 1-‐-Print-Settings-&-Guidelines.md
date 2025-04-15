@@ -1,5 +1,3 @@
-# Print Settings & Guidelines
-
 This page contains the recommended print settings for the DIY Active Pedal system. These apply to **most major parts**, unless otherwise noted in their specific subfolders (e.g., Pedal Arm or Power Supply).
 
 > ⚠️ If you're not familiar with printing large, functional parts — especially in **nylon-carbon fiber** — we highly recommend running a few test prints before committing to the full components.
