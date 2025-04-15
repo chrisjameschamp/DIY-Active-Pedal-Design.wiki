@@ -1,4 +1,4 @@
-# 🖨️ Print Settings & Guidelines
+# - Print Settings & Guidelines
 
 This page contains the recommended print settings for the DIY Active Pedal system. These apply to **most major parts**, unless otherwise noted in their specific subfolders (e.g., Pedal Arm or Power Supply).
 
@@ -6,7 +6,7 @@ This page contains the recommended print settings for the DIY Active Pedal syste
 
 ---
 
-## 🧱 General Print Settings
+## - General Print Settings
 
 | Setting                | Recommendation                        |
 |------------------------|----------------------------------------|
@@ -22,9 +22,9 @@ This page contains the recommended print settings for the DIY Active Pedal syste
 
 ---
 
-## 🧵 Material Tips
+## - Material Tips
 
-### 🟠 **eSun ePA-CF (Nylon-Carbon Fiber)**
+### - **eSun ePA-CF (Nylon-Carbon Fiber)**
 
 This is the primary material used in development and testing.
 
@@ -34,7 +34,7 @@ This is the primary material used in development and testing.
 - Heated chamber or enclosure strongly recommended
 - Excellent strength and layer bonding, minimal warping with proper prep
 
-### 🟢 **PETG+CF or ABS+CF**
+### - **PETG+CF or ABS+CF**
 
 Affordable alternatives that may work well for lower-load parts (like enclosures or mounts).
 
@@ -43,14 +43,14 @@ Affordable alternatives that may work well for lower-load parts (like enclosures
 - Slightly more brittle than nylon, especially ABS+CF
 - Watch out for poor Z-layer bonding with some brands
 
-### ⚪️ **PLA+ / PLA Pro**
+### - **PLA+ / PLA Pro**
 
 Use with caution — not recommended for load-bearing parts like the pedal arm.  
 May be acceptable for mounting plates, test prints, or cosmetic parts.
 
 ---
 
-## 🧪 Print Preparation
+## - Print Preparation
 
 - Always run a **flow calibration and temp tower** for your filament before starting major parts
 - Consider printing **test cubes or layer adhesion samples** to dial in strength
@@ -58,7 +58,7 @@ May be acceptable for mounting plates, test prints, or cosmetic parts.
 
 ---
 
-## 🧩 Part-Specific Nuances
+## - Part-Specific Nuances
 
 Some parts may have specific printing requirements (e.g., support usage, brim size, or orientation).  
 Refer to the appropriate folder inside the [Design Files](https://github.com/ChrisJamesChamp/DIY-Active-Pedal-Design/tree/main/Design%20Files) section of the repository for any part-specific notes or overrides.
