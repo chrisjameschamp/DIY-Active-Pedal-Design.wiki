@@ -1,5 +1,3 @@
-# Hardware Overview
-
 This page lists the global hardware used throughout the DIY Active Pedal project.  
 Most components are sourced from [McMaster-Carr](https://www.mcmaster.com/) or Amazon. Where applicable, alternate sources or notes are included.
 
