@@ -20,11 +20,36 @@ Most components are sourced from [McMaster-Carr](https://www.mcmaster.com/) or A
 
 | **Item**                      | **Part Number**  | **Qty** | **Source**                  | **Notes** |
 |-------------------------------|------------------|--------:|-----------------------------|-----------|
+| Linear Rail                   | JKK60-5-P-150-A1-F4-M / JKK60-10-P-150-A1-F4-M | 1 | [JLC MC](https://jlcmc.com/product/s/B16/BQD-JKK60/FA-%E7%9B%B4%E7%BA%BF%E8%BF%90%E5%8A%A8%E9%9B%B6%E4%BB%B6-%E9%92%A2%E5%88%B6%E7%9B%B4%E7%BA%BF%E6%A8%A1%E7%BB%84?productModelNumber=JKK60-5-P-150-A1-F4-M) | User part number JKK60-5-P-150-A1-F4-M for brake pedals and part number JKK60-10-P-150-A1-F4-M for throttle and/or clutch pedals |
+| 130w NEMA 23 Servo Motor      | iSV57T-130S      | 1       | [Stepper Online](https://www.omc-stepperonline.com/nema-23-integrated-easy-servo-motor-130w-3000rpm-0-45nm-63-73oz-in-20-50vdc-servo-motor-short-shaft-isv57t-130s) |  |
+| Gilphilbert Control Board     | V1.2             | 1       | [GitHub](https://github.com/gilphilbert/DIY-Sim-Racing-FFB-Pedal-PCBs/tree/main/control-board) |  |
+| Gilphilbert Power Board.      | V1.1             | 1       | [GitHub](https://github.com/gilphilbert/DIY-Sim-Racing-FFB-Pedal-PCBs/tree/main/power-board) |  |
+| FPC FFC PCB Converter Board 6P  | N/A             | 1       | [Amazon](https://a.co/d/bPsciNe) |  |
+| FFC Ribbon Flat Flexible Cable, 6 Pin 0.5mm Pitch 300mm Long | N/A | 1 | [Amazon](https://a.co/d/6zGifmP) |  |
+| 6 Pin PCIe Extension Cable      | N/A             | 1       | [Amazon](https://a.co/d/cVutRBN) |  |
+| Kapton Tape                     | N/A             |         | [Amazon](https://a.co/d/9xGHyLZ) |  |
+| USB-C Extension                 | N/A             | 1       | [Amazon](https://a.co/d/dT4IqKd) |  |
+| XT30 Connector Adapter          | N/A             | 1       | [Amazon](https://a.co/d/eTCltLF) |  |
+| JST-XH Connectors               | N/A             |         | [Amazon](https://a.co/d/135aogA) |  |
+| JST-XH Pin Header Connectors    | N/A             |         | [Amazon](https://a.co/d/96Qgd40) |  |
+| RG178 U.FL MHF1 to SMA Coax Cable | N/A           | 1       | [Amazon](https://a.co/d/cNCmAZx) |  |
+| 2.54mm 0.1" Pitch PCB Mount Screw Terminal Block | N/A | 1  | [Amazon](https://a.co/d/gwZj4TC) |  |
 | IEC Connector with Power Switch | 5428N111 / 5428N118 | 1  | [McMaster - 5428N111](https://www.mcmaster.com/5428N111/) / [McMaster - 5428N118](https://www.mcmaster.com/5428N118/) | Use part number 5428N111 with Power Supply LRS-600-36 and part number 5428N118 with LRS-350-36 |
-| M3x0.5mm Heat Set Insert      | 94180A333        | 6       | [McMaster](https://www.mcmaster.com/94180a333/) |  |
+| M3x0.5mm Heat Set Insert      | 94180A333        | 13      | [McMaster](https://www.mcmaster.com/94180a333/) |  |
+| M3x0.5 6mm Socket Head Screw    | 91292A111       | 8       | [McMaster](https://www.mcmaster.com/91292A111/) |  |
+| M3x0.5 16mm Socket Head Screw   | 91292A115       | 4       | [McMaster](https://www.mcmaster.com/91292A115/) |  |
+| M3x0.5 20mm Socket Head Screw   | 91292A123       | 2       | [McMaster](https://www.mcmaster.com/91292A123/) |  |
+| M3x0.5 30mm Socket Head Screw   | 91292A022       | 1       | [McMaster](https://www.mcmaster.com/91292A022/) |  |
 | M3x0.5 14mm Flat Head Screw   | 92125A133        | 4       | [McMaster](https://www.mcmaster.com/92125A133/) |  |
 | M3x0.5 18mm Flat Head Screw   | 92125A135        | 2       | [McMaster](https://www.mcmaster.com/92125A135/) |  |
+| M4x0.7mm Heat Set Insert        | 94180A353       | 12      | [McMaster](https://www.mcmaster.com/94180A353/) |  |
 | M4x0.7 10mm Flat Head Screw   | 92125A190        | 10      | [McMaster](https://www.mcmaster.com/92125A190/) |  |
+| M4x0.7 16mm Flat Head Screw   | 92125A196       | 12      | [McMaster](https://www.mcmaster.com/92125A196/) |  |
+| M5x0.8mm Nut                    | 91828A241       | 6       | [McMaster](https://www.mcmaster.com/91828A241/) |  |
+| M5x0.8mm Heat Set Insert        | 94180A363       | 4       | [McMaster](https://www.mcmaster.com/94180A363/) |  |
+| M5x0.8 18mm Socket Head Screw   | 91292A127       | 2       | [McMaster](https://www.mcmaster.com/91292A127/) |  |
+| M5x0.8 35mm Socket Head Screw   | 91292A193       | 4       | [McMaster](https://www.mcmaster.com/91292A193/) |  |
+| M5x0.8 30mm Socket Head Screw   | 91292A192       | 4       | [McMaster](https://www.mcmaster.com/91292A192/) |  |
 | 6 Pin PCIe Extension Cable    |                  | 6       | [Amazon](https://a.co/d/1YUmfAu)                |  |
 | 16 Gauge Wire (Various Colors) |                 |         | [Amazon](https://a.co/d/feJ6wWT)                |  |
 | Female Spade Connector 16-14 AWG |               | 3       | [Amazon](https://a.co/d/7r9CMHN)                |  |
