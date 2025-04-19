@@ -85,7 +85,7 @@ Insert screws from the **Base Rear** side. Seat the nuts in the **Base Front**, 
 
 ![B_14](https://github.com/user-attachments/assets/a12bed1a-3516-4c39-bb01-c10f10e254dc)
 
-Once the nut is seated properly, you should be able to tighten the screw without tools. Alternate tightening each side evenly for a flush fit.
+Once the nut is seated properly, you should be able to tighten the screw without a wrench. Alternate tightening each side evenly for a flush fit.
 
 ![B_15](https://github.com/user-attachments/assets/5de2da35-d3c7-41e3-8418-89f8a54b2b4a)
 
