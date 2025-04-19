@@ -37,17 +37,19 @@ Most components are sourced from [McMaster-Carr](https://www.mcmaster.com/) or A
 | IEC Connector with Power Switch | 5428N111 / 5428N118 | 1  | [McMaster - 5428N111](https://www.mcmaster.com/5428N111/) / [McMaster - 5428N118](https://www.mcmaster.com/5428N118/) | Use part number 5428N111 with Power Supply LRS-600-36 and part number 5428N118 with LRS-350-36 |
 | M3x0.5mm Heat Set Insert      | 94180A333        | 13      | [McMaster](https://www.mcmaster.com/94180a333/) |  |
 | M3x0.5 6mm Socket Head Screw    | 91292A111       | 8       | [McMaster](https://www.mcmaster.com/91292A111/) |  |
+| M3x0.5 8mm Socket Head Screw    | 91292A112       | 2       | [McMaster](https://www.mcmaster.com/91292A112/) |  |
 | M3x0.5 16mm Socket Head Screw   | 91292A115       | 4       | [McMaster](https://www.mcmaster.com/91292A115/) |  |
 | M3x0.5 20mm Socket Head Screw   | 91292A123       | 2       | [McMaster](https://www.mcmaster.com/91292A123/) |  |
 | M3x0.5 30mm Socket Head Screw   | 91292A022       | 1       | [McMaster](https://www.mcmaster.com/91292A022/) |  |
 | M3x0.5 14mm Flat Head Screw   | 92125A133        | 4       | [McMaster](https://www.mcmaster.com/92125A133/) |  |
 | M3x0.5 18mm Flat Head Screw   | 92125A135        | 2       | [McMaster](https://www.mcmaster.com/92125A135/) |  |
 | M4x0.7mm Heat Set Insert        | 94180A353       | 12      | [McMaster](https://www.mcmaster.com/94180A353/) |  |
-| M4x0.7 10mm Flat Head Screw   | 92125A190        | 10      | [McMaster](https://www.mcmaster.com/92125A190/) |  |
+| M4x0.7 10mm Flat Head Screw   | 92125A190        | 12      | [McMaster](https://www.mcmaster.com/92125A190/) |  |
 | M4x0.7 16mm Flat Head Screw   | 92125A196       | 12      | [McMaster](https://www.mcmaster.com/92125A196/) |  |
 | M4x0.7 18mm Flat Head Screw   | 91292A043       | 4       | [McMaster](https://www.mcmaster.com/91292A043/) |  |
 | M5x0.8mm Nut                    | 91828A241       | 6       | [McMaster](https://www.mcmaster.com/91828A241/) |  |
 | M5x0.8mm Heat Set Insert        | 94180A363       | 5       | [McMaster](https://www.mcmaster.com/94180A363/) |  |
+| M5x0.8 10mm Flat Head Screw     | 92125A208       | 1       | [McMaster](https://www.mcmaster.com/92125A208/) |  |
 | M5x0.8 18mm Socket Head Screw   | 91292A127       | 2       | [McMaster](https://www.mcmaster.com/91292A127/) |  |
 | M5x0.8 35mm Socket Head Screw   | 91292A193       | 4       | [McMaster](https://www.mcmaster.com/91292A193/) |  |
 | M5x0.8 30mm Socket Head Screw   | 91292A192       | 4       | [McMaster](https://www.mcmaster.com/91292A192/) |  |
