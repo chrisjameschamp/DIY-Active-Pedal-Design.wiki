@@ -1,7 +1,4 @@
-<div align="center">
-  <img width="800" src="https://github.com/user-attachments/assets/f88d6839-07ec-4238-9079-26d3697f634e">
-</div>
-
+![Header](https://github.com/user-attachments/assets/f88d6839-07ec-4238-9079-26d3697f634e)
 
 ## Choosing the Correct Power Supply
 
@@ -18,24 +15,18 @@ There are two compatible power supplies for this project. These instructions are
 
 ### Mounting the PSU into the Enclosure
 
-<div align="center">
-  <img width="800" src="https://github.com/user-attachments/assets/9a1147b5-4225-4bea-a0ef-4d07301ccc9d">
-</div>
+![PSU Placement](https://github.com/user-attachments/assets/9a1147b5-4225-4bea-a0ef-4d07301ccc9d)
 
 1. Place the power supply into the enclosure.
 2. Align the mounting holes in the PSU with the countersunk holes in the case.
 
-<div align="center">
-  <img width="800" src="https://github.com/user-attachments/assets/f96cc434-4c1d-4158-884f-bebcec042e3e">
-</div>
+![Screws](https://github.com/user-attachments/assets/f96cc434-4c1d-4158-884f-bebcec042e3e)
 
 - Use [M4x10mm Flat Head Screws](https://www.mcmaster.com/92125A135/).
 - The LRS-600-36 uses **10 screws**, the LRS-350-36 uses **8**.
 > ⚠️ **Important:** Screws for the bottom of the PSU must not exceed **10mm** in length — longer screws may damage the internal PCB.
 
-<div align="center">
-  <img width="800" src="https://github.com/user-attachments/assets/5a10e7ca-0e7e-4632-a7ad-47e60773efa4">
-</div>
+![Underside](https://github.com/user-attachments/assets/5a10e7ca-0e7e-4632-a7ad-47e60773efa4)
 
 ---
 
@@ -48,9 +39,7 @@ Wire color convention:
 - **White** → Neutral (N)
 - **Green** → Ground (⏚)
 
-<div align="center">
-  <img width="800" src="https://github.com/user-attachments/assets/44a1b113-5e50-4f3b-8a3f-8924bf2cea09">
-</div>
+![IEC Wiring](https://github.com/user-attachments/assets/44a1b113-5e50-4f3b-8a3f-8924bf2cea09)
 
 1. Strip the other ends of the wires (~10mm / ½") and twist the strands.
 2. Feed all three wires through the **rightmost hole** on the rear of the enclosure.
@@ -70,9 +59,7 @@ Use three [6-Pin PCIe Extension Cables](https://a.co/d/1YUmfAu). Each will be cu
 1. Cut the cable about **75% down the female side**, keeping the male end for wiring.
 2. Save the female ends — you’ll use them later.
 
-<div align="center">
-  <img width="800" src="https://github.com/user-attachments/assets/9b3279dd-b3b8-45bc-96bb-92b6dc8aa4ab">
-</div>
+![Cable Prep](https://github.com/user-attachments/assets/9b3279dd-b3b8-45bc-96bb-92b6dc8aa4ab)
 
 If your cables are braided:
 - Use a lighter to carefully melt the end of the braid.
@@ -81,9 +68,7 @@ If your cables are braided:
 1. Strip each wire (~10mm / ½").
 2. Twist the **three top wires together** (clip side = positive), and **three bottom wires together** (opposite = negative).
 
-<div align="center">
-  <img width="800" src="https://github.com/user-attachments/assets/c23adeb1-7e74-4d6b-ba38-79b09d92d0eb">
-</div>
+![Cable Strip](https://github.com/user-attachments/assets/c23adeb1-7e74-4d6b-ba38-79b09d92d0eb)
 
 Wire to PSU as follows:
 - Positive bundle (top/clip side) → **V+**
@@ -91,17 +76,13 @@ Wire to PSU as follows:
 
 > 💡 Tip: Tuck each wire under the **left edge** of the screw clamp so the tightening action pulls the wire **into** the terminal instead of pushing it out.
 
-<div align="center">
-  <img width="800" src="https://github.com/user-attachments/assets/e2553602-b1df-4c1a-aca6-b0c90ed91448">
-</div>
+![Terminal Wiring](https://github.com/user-attachments/assets/e2553602-b1df-4c1a-aca6-b0c90ed91448)
 
 Once wired, insert the plastic PCIe connector into the rectangular cutout in the PSU housing. It should press fit securely in place.
 
 Repeat for the remaining PCIe cables.
 
-<div align="center">
-  <img width="800" src="https://github.com/user-attachments/assets/feeefe3a-4e47-4b18-bc8c-933364701294">
-</div>
+![Cable Inserted](https://github.com/user-attachments/assets/feeefe3a-4e47-4b18-bc8c-933364701294)
 
 ---
 
@@ -111,9 +92,7 @@ The rear panel (IO cover) secures the IEC and PCIe connectors in place.
 
 1. Insert six [M3x0.5mm Heat Set Inserts](https://www.mcmaster.com/94180a333/) into the printed holes around the rear IO and top side of the PSU housing.
 
-<div align="center">
-  <img width="800" src="https://github.com/user-attachments/assets/bb3cb38d-2663-4bde-8b7b-c5a51c4b8153">
-</div>
+![Heat Set Prep](https://github.com/user-attachments/assets/bb3cb38d-2663-4bde-8b7b-c5a51c4b8153)
 
 **Tips for inserting:**
 - Use a soldering iron or heat-set insert tip.
@@ -128,18 +107,14 @@ The rear panel (IO cover) secures the IEC and PCIe connectors in place.
 - The **IEC and PCIe connectors are "sandwiched"** in place by the inside cutouts of the IO cover.
 - It should be obvious when seated correctly.
 
-<div align="center">
-  <img width="800" src="https://github.com/user-attachments/assets/0c95248e-63d0-4cad-9126-075ba073f201">
-</div>
+![IO Fit](https://github.com/user-attachments/assets/0c95248e-63d0-4cad-9126-075ba073f201)
 
 3. Install six **M3 Flat Head Screws**:
 - Use **18mm screws** on the PCIe connector side (2x)
 - Use **14mm screws** for the other 4 positions
 
-<div align="center">
-  <img width="800" src="https://github.com/user-attachments/assets/f88d6839-07ec-4238-9079-26d3697f634e">
-</div>
+![Final Assembly](https://github.com/user-attachments/assets/f88d6839-07ec-4238-9079-26d3697f634e)
 
 ---
 
-✅ Congratulations — you've successfully completed the power supply assembly!
+✅ **Congratulations — you've successfully completed the power supply assembly!**
