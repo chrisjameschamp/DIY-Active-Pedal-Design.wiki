@@ -45,6 +45,7 @@ Most components are sourced from [McMaster-Carr](https://www.mcmaster.com/) or A
 | M4x0.7mm Heat Set Insert        | 94180A353       | 12      | [McMaster](https://www.mcmaster.com/94180A353/) |  |
 | M4x0.7 10mm Flat Head Screw   | 92125A190        | 10      | [McMaster](https://www.mcmaster.com/92125A190/) |  |
 | M4x0.7 16mm Flat Head Screw   | 92125A196       | 12      | [McMaster](https://www.mcmaster.com/92125A196/) |  |
+| M4x0.7 18mm Flat Head Screw   | 91292A043       | 4       | [McMaster](https://www.mcmaster.com/91292A043/) |  |
 | M5x0.8mm Nut                    | 91828A241       | 6       | [McMaster](https://www.mcmaster.com/91828A241/) |  |
 | M5x0.8mm Heat Set Insert        | 94180A363       | 4       | [McMaster](https://www.mcmaster.com/94180A363/) |  |
 | M5x0.8 18mm Socket Head Screw   | 91292A127       | 2       | [McMaster](https://www.mcmaster.com/91292A127/) |  |
@@ -65,3 +66,7 @@ Most components are sourced from [McMaster-Carr](https://www.mcmaster.com/) or A
 | Phillips Screwdriver    | Used on servo terminals and PSU hardware  | [Amazon](https://a.co/d/51JuKkx) |           |
 | Wire Cutter / Stripper  | Cutting and sizing various wire gauges    | [Amazon](https://a.co/d/bDq0bsw) |           |
 | Wire Crimpers           | Crimping spade connectors for PSU wiring  | [Amazon](https://a.co/d/4IQGzi9) |           |
+| Solder Sucker           | Removing solder from the servo PCB        | [Amazon](https://a.co/d/7CwE0fZ) |           |
+| Soldering Flux          | Assist in flowing solder joints on servo PCB | [Amazon](https://a.co/d/gJTm98K) |        |
+| Stepper Drill Bit.      | Drilling a hole into the Servo Motor Housing | [Amazon](https://a.co/d/5LvPfa7) |        |
+
