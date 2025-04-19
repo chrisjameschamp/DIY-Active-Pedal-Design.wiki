@@ -80,7 +80,7 @@ Now drill a hole in the center of the side housing (with the PCB removed). The h
 
 ---
 
-### Reassembly
+## Reassembly
 
 ![S_10](https://github.com/user-attachments/assets/503d8a36-be5b-47c8-b682-3c4db7bcd208)
 
