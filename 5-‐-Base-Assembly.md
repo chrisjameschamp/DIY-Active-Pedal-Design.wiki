@@ -108,4 +108,25 @@ Then add:
 
 ---
 
+### Prepping the PCBs
+
+Next, we need to prep the PCBs. This build uses the excellent open-source PCB designs by [gilphilbert](https://github.com/gilphilbert) — specifically the **V1.1 Power Board** and **V1.2 Control Board**, available here: [DIY-Sim-Racing-FFB-Pedal-PCBs](https://github.com/gilphilbert/DIY-Sim-Racing-FFB-Pedal-PCBs).
+
+These boards can be ordered **mostly pre-assembled** through [JLCPCB](https://jlcpcb.com/), but there are still a few components that will need to be soldered by hand to complete the build.
+
+![B_19](https://github.com/user-attachments/assets/e26735f5-0af3-4bca-aa84-69202fba01c6)
+
+In the [Servo Motor & Rail Assembly guide](https://github.com/chrisjameschamp/DIY-Active-Pedal-Design/wiki/4-%E2%80%90-Servo-Motor-&-Rail-Assembly), we used ribbon cables from the [JST-XH connector kit](https://a.co/d/135aogA).
+
+For the PCB connection, you’ll now need:
+- 3 × 2-pin headers  
+- 1 × 3-pin header  
+- 1 × 4-pin header  
+- 1 × 5-pin header  
+
+These are all included in the JST-XH kit listed above.
+
+---
+
 More coming soon...
+
