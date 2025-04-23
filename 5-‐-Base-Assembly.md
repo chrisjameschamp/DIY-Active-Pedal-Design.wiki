@@ -110,23 +110,121 @@ Then add:
 
 ### Prepping the PCBs
 
-Next, we need to prep the PCBs. This build uses the excellent open-source PCB designs by [gilphilbert](https://github.com/gilphilbert) — specifically the **V1.1 Power Board** and **V1.2 Control Board**, available here: [DIY-Sim-Racing-FFB-Pedal-PCBs](https://github.com/gilphilbert/DIY-Sim-Racing-FFB-Pedal-PCBs).
+This build uses the excellent open-source PCB designs by [gilphilbert](https://github.com/gilphilbert), specifically the:
 
-These boards can be ordered **mostly pre-assembled** through [JLCPCB](https://jlcpcb.com/), but there are still a few components that will need to be soldered by hand to complete the build.
+- **V1.2 Control Board**
+- **V1.1 Power Board**
+
+You can order both boards pre-assembled from [JLCPCB](https://jlcpcb.com), but a few components must still be soldered manually.
 
 ![B_19](https://github.com/user-attachments/assets/e26735f5-0af3-4bca-aa84-69202fba01c6)
 
-In the [Servo Motor & Rail Assembly guide](https://github.com/chrisjameschamp/DIY-Active-Pedal-Design/wiki/4-%E2%80%90-Servo-Motor-&-Rail-Assembly), we used ribbon cables from the [JST-XH connector kit](https://a.co/d/135aogA).
+From the [Servo Motor & Rail Assembly guide](https://github.com/chrisjameschamp/DIY-Active-Pedal-Design/wiki/4-%E2%80%90-Servo-Motor-&-Rail-Assembly), you’ll already have used some parts from this [JST-XH Connector Kit](https://a.co/d/135aogA). For this step, you’ll need:
 
-For the PCB connection, you’ll now need:
 - 3 × 2-pin headers  
 - 1 × 3-pin header  
 - 1 × 4-pin header  
 - 1 × 5-pin header  
 
-These are all included in the JST-XH kit listed above.
+All of these are included in the kit above.
+
+![B_20](https://github.com/user-attachments/assets/f4d8c227-48c6-4b40-8096-d10653cc4e54)
+
+Next, grab the Control PCB, a [12" (30cm) coax cable](https://a.co/d/1Ux7UWo), 3 × [M3x6mm Cap Head Screws](https://www.mcmaster.com/91292A111/), and some [Kapton tape](https://a.co/d/9xGHyLZ).
+
+Apply Kapton tape to the underside of the control board, fully covering any exposed pins or traces.
+
+> This is a safety precaution: although rare, carbon fiber-filled filaments could potentially cause electrical shorts if traces come into contact with the printed surface.
+
+![B_28](https://github.com/user-attachments/assets/b3c08401-e80c-448b-87f0-392a4a09333a)
+
+Repeat this step for the Power PCB. You can set the Power PCB aside for now — we’ll return to it shortly.
+
+> Tip: If the tape covers any mounting holes, you can gently score it with a razor blade to allow screws to pass through cleanly.
+
+---
+
+### Electronics Assembly
+
+Insert the Control PCB into the center cavity of the **Base Rear**, with the Kapton-insulated side facing down.
+
+Secure the board using 3 × [M3x6mm Cap Head Screws](https://www.mcmaster.com/91292A111/).
+
+![B_22](https://github.com/user-attachments/assets/0f1c0a58-a867-4c1b-92ec-4f4eb34b2f81)
+
+Feed the **coax cable** through both side openings in the base. The smaller end should go in first — the larger SMA connector won't fit through the holes.
+
+> The picture only shows it routed through the left side opening, make sure to route it through both openings.
+
+![B_23](https://github.com/user-attachments/assets/54557744-67ad-4e3c-8800-4ead69412b18)
+
+Connect the small end of the coax cable to the antenna port on the Control PCB.
+
+Place the **servo motor and linear rail** assembly with the PCB housing facing up.
+
+Then place the base assembly over it — the servo wires should pass through the front-side opening. The base should sit flush over the motor housing.
+
+> The base assembly will just rest on the servo and linear rail for now but will be attached together in a later step.
+
+![B_24](https://github.com/user-attachments/assets/e1a28b71-5e77-4de2-ae9c-7927a6f28f44)
+
+Identify the two thickest-gauge wires — these are your **power leads**. Measure them from their origin point to the last cavity opening and trim them to length.
+
+![B_25](https://github.com/user-attachments/assets/bb848da1-832c-4ae0-a1e0-b7f28fb841f1)
+
+Strip about 10mm (~½") of insulation, twist the strands, and tin the ends with solder. Then add heat shrink tubing, leaving ~2–3mm of exposed tip.
+
+![B_26](https://github.com/user-attachments/assets/5a55efe2-834c-4f28-8160-a4fe70f3d115)
+
+Route both wires through the first and second openings in the base.
+
+![B_27](https://github.com/user-attachments/assets/80359d34-d582-4723-8541-c3b8b5b10807)
+
+Attach them to the screw terminal block on the Power PCB — red to **V+**, black to **V-**. Take care not to overtighten the screws, as this can damage the terminal solder joints.
+
+![B_29](https://github.com/user-attachments/assets/ebd49f8d-db63-41ed-bb96-dcf5d0481822)
+
+Secure the Power PCB into the rear cavity using 3 × [M3x6mm Cap Head Screws](https://www.mcmaster.com/91292A111/).
+
+Grab a [6-pin FFC Converter Board](https://a.co/d/bPsciNe) and a 6-pin ribbon cable.
+
+Trim the ribbon cable to length — it should reach comfortably from the Power PCB cavity to the Control PCB cavity.
+
+![B_30](https://github.com/user-attachments/assets/3dcda3ec-8a1c-4624-9c0c-90bb1acf32cd)
+
+Use a [5-pin JST-XH female connector](https://a.co/d/135aogA) and crimp terminals. For best results, use the [iCrimp IWS-3220M tool](https://a.co/d/2UduHEA).
+
+![B_31](https://github.com/user-attachments/assets/7d45999f-0c22-44c3-80b1-0298cea4cdd8)
+
+Crimp and insert the wires in the following order (left to right):
+- Red
+- Black
+- Yellow
+- Blue
+- Green
+
+> Double-check orientation: **Red must align with the 5V pin** on the Control PCB header.
+
+Strip and tin the other ends of the wires (~2–3mm), then solder them to the **top side** of the converter board in this order:
+
+- Pin 1 → Red  
+- Pin 2 → Black  
+- Pin 3 → Yellow  
+- Pin 4 → Blue  
+- Pin 5 → Green  
+
+> Solder from the **same side as the ribbon cable connector** to avoid excess buildup on the underside.
+
+![B_32](https://github.com/user-attachments/assets/613aa196-e07d-4b35-824d-3248772244f6)
+
+Cover the bottom side of the board with Kapton tape for insulation. Again, score mounting holes if necessary.
+
+Take the [300mm FFC Ribbon Cable](https://a.co/d/6zGifmP). With the connector lock **open**, insert the cable fully — exposed side should face the contacts.
+
+Once fully inserted, close the lock to secure it.
+
+![B_34](https://github.com/user-attachments/assets/d27add82-9b79-4578-b280-79b0f9cca57c)
 
 ---
 
 More coming soon...
-
