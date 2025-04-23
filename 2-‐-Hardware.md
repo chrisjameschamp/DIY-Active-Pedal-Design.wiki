@@ -71,4 +71,5 @@ Most components are sourced from [McMaster-Carr](https://www.mcmaster.com/) or A
 | Solder Sucker           | Removing solder from the servo PCB        | [Amazon](https://a.co/d/7CwE0fZ) |           |
 | Soldering Flux          | Assist in flowing solder joints on servo PCB | [Amazon](https://a.co/d/gJTm98K) |        |
 | Stepper Drill Bit.      | Drilling a hole into the Servo Motor Housing | [Amazon](https://a.co/d/5LvPfa7) |        |
+| Micro Connector Crimper | Crimping the connectors on the JST connectors | [Amazon](https://a.co/d/2UduHEA) |       |
 
