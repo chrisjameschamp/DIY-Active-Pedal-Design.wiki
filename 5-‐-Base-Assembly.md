@@ -221,9 +221,129 @@ Cover the bottom side of the board with Kapton tape for insulation. Again, score
 
 Take the [300mm FFC Ribbon Cable](https://a.co/d/6zGifmP). With the connector lock **open**, insert the cable fully — exposed side should face the contacts.
 
-Once fully inserted, close the lock to secure it.
+Once the ribbon cable is fully inserted into the connector, close the lock to secure it.
 
 ![B_34](https://github.com/user-attachments/assets/d27add82-9b79-4578-b280-79b0f9cca57c)
+
+In the base assembly, there's a slot in the corner of the cavity where you placed the power PCB.  
+Feed the ribbon cable through this slot so that it exits cleanly into the adjacent compartment.
+
+![B_35](https://github.com/user-attachments/assets/ac6a53f4-c7d0-4f7f-95d7-f8680064adc7)
+
+Gently move the power and ground servo motor wires aside, and place the ribbon cable PCB into position.  
+Use the cutout in the base assembly as a guide and visually confirm alignment with the mounting holes before securing.
+
+Attach the board using 2 × [M3x6mm Cap Head Screws](https://www.mcmaster.com/91292A111/).
+
+![B_36](https://github.com/user-attachments/assets/01f42548-68aa-4447-af3e-e6f4cf84d1f8)
+
+Carefully feed the attached JST connector through the cable opening into the control PCB cavity.
+
+![B_37](https://github.com/user-attachments/assets/da4fb56e-a1df-4795-bbb5-e6c5506c6b01)
+
+Adjust the cable so there’s even slack between both cavities, then plug it into the **5-pin JST header** on the control PCB.
+
+![B_38](https://github.com/user-attachments/assets/631bdbc7-dc8a-4f9f-827d-f630cee0a033)
+
+Trim the 3-wire ribbon cable (TX/GND/RX) from the servo motor to the correct length, as shown.
+
+![B_39](https://github.com/user-attachments/assets/28f8a4ab-ed2b-4f10-a6dc-7d1f6cb9f9a6)
+
+Crimp on a **3-pin JST-XH connector**.  
+**Important:** The pin order differs between the servo motor and the control PCB.
+
+- On the **servo motor PCB**: `TX`, `GND`, `RX`
+- On the **control PCB**: `TX`, `RX`, `GND`
+
+> Be sure to match each signal accordingly, even if the physical positions differ.
+
+Now trim and prepare the 4-wire ribbon cable from the servo motor (used for direction/pulse signals).
+
+![B_40](https://github.com/user-attachments/assets/b492f7c0-3c7d-40f6-abf9-ac8b36314de7)
+
+Make sure the wires are inserted into the JST connector in the correct order:
+- The **purple wire (DIR–)** should be in the corner position.
+
+![B_41](https://github.com/user-attachments/assets/8d37e75a-3303-47dd-a2a9-1c97ff14a5c9)
+
+Trim two wires (positive and ground) to the length of one cavity, as pictured:
+
+![B_42](https://github.com/user-attachments/assets/0c147397-d052-429f-a09d-a300a5f07c6d)
+
+Crimp **JST connectors** onto both ends of the wires.  
+Ensure the orientation is the same on both sides for proper polarity alignment.
+
+![B_43](https://github.com/user-attachments/assets/34bac793-fc17-4c7d-b493-d7efbac46de2)
+
+Connect the wires between the **Control PCB** and the **Power PCB** — this completes the 5V power bridge.
+
+---
+
+## Rear IO Bracket Assembly
+
+![B_44](https://github.com/user-attachments/assets/ea3231f8-7564-4bf1-b6f7-e16d004efa9d)
+
+Begin by gathering the **Rear IO Bracket** and **Rear Cover**. You'll need both for the following steps.
+
+Use a USB-C panel mount extension cable. This guide is designed around this specific [USB-C Extension Cable](https://a.co/d/dT4IqKd).
+
+![B_45](https://github.com/user-attachments/assets/861195cf-4591-453a-baa3-2ecd39015933)
+
+The non-panel mount end of this cable is too bulky to fit inside the enclosure, so we need to reduce its size.
+
+Carefully score the outer rubber sleeve with a **razor blade**, then peel it back to expose the slimmer USB-C connector underneath.
+
+![B_46](https://github.com/user-attachments/assets/61a9087a-cc0b-40cf-9340-d267de506134)
+
+Feed the **USB-C extension cable** through the slot in the **Rear IO Bracket**.
+
+Use a [6-Pin PCIe Extension Cable](https://a.co/d/1YUmfAu). Each will be cut and wired into the PSU.
+
+1. Cut the cable about **75% down the male side**, keeping the **female end** for wiring.
+2. Save the male ends for use later.
+
+![B_47](https://github.com/user-attachments/assets/7ef5c097-5c41-4d0c-b093-76b35de64ad2)
+
+If using **braided cables**:
+- Carefully melt the braid with a lighter.
+- Pull the end off with pliers to clean it up.
+
+Then:
+1. Strip each wire ~20mm (¾").
+2. Twist the **top three wires** together (clip side = positive).
+3. Twist the **bottom three wires** together (opposite side = negative).
+
+![PSU_REF](https://github.com/user-attachments/assets/ac82bb25-c53f-420e-a0c7-5f167df3bdc5)
+
+Grab a female [XT30 Connector](https://a.co/d/eTCltLF) and trim its leads to the same length as one cavity.
+
+![B_48](https://github.com/user-attachments/assets/d8d329ed-865d-48ff-8cdd-417678108734)
+
+Slide a [heat shrink tube](https://a.co/d/6q7Hp4a) over each of the positive and negative wires.  
+Use a **hook splice** to solder the:
+
+- **Top 3 wires** to the **red XT30 wire**
+- **Bottom 3 wires** to the **black XT30 wire**
+
+![B_49](https://github.com/user-attachments/assets/a877f70f-ef24-4e63-97ca-02bde9f1c03c)
+
+Once soldered:
+- Slide the heat shrink tubing over the joint
+- Shrink it with a lighter or heat gun for a secure and insulated connection
+
+![B_50](https://github.com/user-attachments/assets/4a3551ee-59ed-4eea-90bf-2b603f022729)
+
+Insert the XT30 connector into the **Rear IO Bracket**.  
+**Important:** Make sure the small locking tab is facing up — this will be upside-down during assembly.
+
+![B_51](https://github.com/user-attachments/assets/aa2dbb15-3859-48e8-803d-ac8aee434292)
+
+Feed the XT30 power cable through the **rear-most opening** of the enclosure and plug it into the XT30 header on the **Power PCB**.
+
+![B_52](https://github.com/user-attachments/assets/96e72321-4d2a-46d0-8355-c1c719545f0a)
+
+Now feed the **USB-C cable** through the same rear opening.  
+It will be a tight fit but will slide through cleanly with a bit of patience.
 
 ---
 
