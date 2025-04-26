@@ -279,7 +279,7 @@ Connect the wires between the **Control PCB** and the **Power PCB** — this com
 
 ---
 
-## Rear IO Bracket Assembly
+### Rear IO Bracket Assembly
 
 ![B_44](https://github.com/user-attachments/assets/ea3231f8-7564-4bf1-b6f7-e16d004efa9d)
 
@@ -344,6 +344,91 @@ Feed the XT30 power cable through the **rear-most opening** of the enclosure and
 
 Now feed the **USB-C cable** through the same rear opening.  
 It will be a tight fit but will slide through cleanly with a bit of patience.
+
+![B_53](https://github.com/user-attachments/assets/2986703d-423d-4c1d-b24f-6fd24ecf70b9)
+
+---
+
+## Installing the Rear IO Bracket
+
+Slowly push the **Rear IO Bracket** into the **Base Assembly**.  
+There are a lot of wires to manage, so work carefully and go little by little.  
+The power cable should be flexible enough to loop around inside the enclosure, allowing the bracket to fully seat.
+
+> **Important:** Route the **antenna coax cable** through the small cutout in the base assembly as you install the bracket. The cable should route downward in the current orientation.
+
+![B_54](https://github.com/user-attachments/assets/c732c559-7858-4dbc-b942-f4e462ebc179)
+
+Secure the Rear IO Bracket with **2 × [M3x20mm Cap Head Screws](https://www.mcmaster.com/91292A123/)**.
+
+![B_55](https://github.com/user-attachments/assets/9d9510c1-49f4-4d5f-a6bd-5ff44e94f181)
+
+Take the USB cable and **coil it loosely** as shown below:
+
+![B_56](https://github.com/user-attachments/assets/d492c2c5-87fc-4e0b-a3e4-890216493fd3)
+
+Carefully part the **load cell wires** and **servo power wires**.  
+Slide the USB-C connector through the opening and plug it into the **Control PCB**.
+
+![B_57](https://github.com/user-attachments/assets/71ee548b-b2c7-4d8f-aad8-a71fd68d5467)
+
+After plugging it in, **coil the USB cable** neatly and tuck it between the capacitors on the **Power PCB**.
+
+---
+
+### Attaching the Base Plate
+
+If you are using a **machined base plate**, skip this first step.  
+If you are using a **3D printed base plate**, you need to insert:
+
+- **4 × M5 Standard Nuts** into the hex cutouts in the base assembly.
+
+![B_58](https://github.com/user-attachments/assets/e0c61d82-7801-4e1a-a511-fcb1bdbcba4e)
+
+For **machined base plates**:
+- Tap the four holes marked with green arrows below using an **M5x0.8 thread tap**.
+- The recommended material (6061 aluminum) should tap easily.
+
+![B_59](https://github.com/user-attachments/assets/d2c1907e-0f82-4f49-b95a-3229d202eedc)
+
+Place the base plate onto the **Base Assembly**, aligning the pre-drilled holes.  
+Make sure the **countersinks** are facing upward.
+
+![B_60](https://github.com/user-attachments/assets/85a0412a-ccf0-4db5-a355-f9d7e7242b3f)
+
+Install:
+
+- **12 × [M4x16mm Flat Head Screws](https://www.mcmaster.com/92125A196/)**
+
+Tighten them in a **clockwise pattern**, starting at the center and working outward.
+
+![B_61](https://github.com/user-attachments/assets/22ee93c2-b9a4-44f2-97f3-42ec052a6201)
+
+Carefully flip the assembly over.  
+**Important:** The linear rail and servo motor are not yet secured, and you must also avoid crushing the hanging ribbon cable.
+
+![B_62](https://github.com/user-attachments/assets/b81f3e27-8354-4f19-91b6-c5471b31c20b)
+
+Depending on your base plate:
+
+| Base Plate Type    | Screw Size | Notes |
+|--------------------|------------|-------|
+| Machined Plate      | [M5x35mm Cap Head Screws](https://www.mcmaster.com/91292A193/) | |
+| 3D Printed Plate (with nuts) | [M5x30mm Cap Head Screws](https://www.mcmaster.com/91292A192/) | |
+
+You will also need:
+
+- **8 × [M5 Undersized Washers](https://www.mcmaster.com/98689A114/)** (2 washers per screw)
+
+The washers ensure the screws tighten to the correct depth without damaging the part.
+
+Insert:
+
+- 1 × Screw + 2 Washers into each linear rail mounting hole
+- Tighten firmly, but **do not over-torque**.
+
+![B_63](https://github.com/user-attachments/assets/47e7176c-42af-4c4b-beb2-725dce643fcb)
+
 
 ---
 
