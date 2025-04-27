@@ -119,6 +119,20 @@ You can order both boards pre-assembled from [JLCPCB](https://jlcpcb.com), but a
 
 ![B_19](https://github.com/user-attachments/assets/e26735f5-0af3-4bca-aa84-69202fba01c6)
 
+Before proceeding, we need to configure the **DIP switches** to identify which type of pedal you're building: **Throttle**, **Brake**, or **Clutch**.
+
+Locate the **DIP switch** circled in pink in the image below:
+
+![B_68](https://github.com/user-attachments/assets/4d7a5cc1-2e18-4b67-a931-95a93778644e)
+
+There’s a guide printed on the back of the PCB itself, but for quick reference, here’s a clearer version:
+
+![image](https://github.com/user-attachments/assets/cf4c8974-0fbc-4ce0-8b5b-58522ad2a2fb)
+
+Set the switches according to the chart to match your desired pedal type.
+
+---
+
 From the [Servo Motor & Rail Assembly guide](https://github.com/chrisjameschamp/DIY-Active-Pedal-Design/wiki/4-%E2%80%90-Servo-Motor-&-Rail-Assembly), you’ll already have used some parts from this [JST-XH Connector Kit](https://a.co/d/135aogA). For this step, you’ll need:
 
 - 3 × 2-pin headers  
@@ -404,6 +418,24 @@ Tighten them in a **clockwise pattern**, starting at the center and working outw
 
 ![B_61](https://github.com/user-attachments/assets/22ee93c2-b9a4-44f2-97f3-42ec052a6201)
 
+---
+
+### Optional: Vibration Isolation
+
+This next step is optional, but highly recommended. To help isolate vibrations from the pedals and prevent them from transferring into your sim rig, you can add a thin layer of [adhesive silicone](https://a.co/d/0RqzMVF) underneath the assembly.
+
+![B_69](https://github.com/user-attachments/assets/79f5a856-0334-4b10-a06c-35296dcde067)
+
+Cut a strip of silicone to approximately **15¾ inches × 2¼ inches** (400mm × 57mm).
+
+Apply it centered along the bottom of the base plate:
+
+![B_70](https://github.com/user-attachments/assets/194af7a5-d48e-48f4-8c31-d66eaadb3a79)
+
+> **Note:**  
+> It's okay if the silicone covers the **center mounting screws**.  
+> However, **do not cover** the screw heads for the **base plate perimeter** — you'll need access to these screws for future maintenance or troubleshooting.
+
 Carefully flip the assembly over.  
 **Important:** The linear rail and servo motor are not yet secured, and you must also avoid crushing the hanging ribbon cable.
 
@@ -429,7 +461,34 @@ Insert:
 
 ![B_63](https://github.com/user-attachments/assets/47e7176c-42af-4c4b-beb2-725dce643fcb)
 
+---
+
+### Attaching the Rear Cover
+
+Now we can install the **Rear Cover** onto the back of the **Base Assembly**.
+
+You will need:
+- 2 × [M3 Heat Set Inserts](https://www.mcmaster.com/94180a333/)
+- 2 × [M3x16mm Cap Head Screws](https://www.mcmaster.com/91292A115/)
+- 1 × [M3x30mm Cap Head Screw](https://www.mcmaster.com/91292A022/)
+
+![B_65](https://github.com/user-attachments/assets/d42d63dd-db05-4292-a1a5-8b9c5a24d572)
+
+First, insert the two **M3 Heat Set Inserts** into the yellow-circled holes on the **Rear IO Bracket**.
+
+![B_66](https://github.com/user-attachments/assets/a1c67569-995f-440c-8d36-d8a2090358b5)
+
+Next, slot the **Rear Cover** over the PCIe connector and position it so that it sandwiches the USB connector between the **Rear IO Bracket** and the **Rear Cover**.
+
+![B_64](https://github.com/user-attachments/assets/0bd26569-702e-4a72-9b1b-d1327e6baf34)
+
+Secure the Rear Cover using:
+- 2 × [M3x16mm Cap Head Screws](https://www.mcmaster.com/91292A115/) (top screw positions — into the new heat set inserts)
+- 1 × [M3x30mm Cap Head Screw](https://www.mcmaster.com/91292A022/) (bottom center position)
+
+![B_67](https://github.com/user-attachments/assets/1a951275-2d0c-49d8-87eb-ad42701e1948)
 
 ---
 
-More coming soon...
+✅ **Congratulations!**  
+You’ve successfully completed the full **Base Assembly** — this is the most complex part of the build. From here, it’s all downhill!
