@@ -361,10 +361,6 @@ It will be a tight fit but will slide through cleanly with a bit of patience.
 
 ![B_53](https://github.com/user-attachments/assets/2986703d-423d-4c1d-b24f-6fd24ecf70b9)
 
----
-
-## Installing the Rear IO Bracket
-
 Slowly push the **Rear IO Bracket** into the **Base Assembly**.  
 There are a lot of wires to manage, so work carefully and go little by little.  
 The power cable should be flexible enough to loop around inside the enclosure, allowing the bracket to fully seat.
