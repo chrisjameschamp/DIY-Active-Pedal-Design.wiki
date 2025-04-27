@@ -57,6 +57,7 @@ Most components are sourced from [McMaster-Carr](https://www.mcmaster.com/) or A
 | 6 Pin PCIe Extension Cable    |                  | 6       | [Amazon](https://a.co/d/1YUmfAu)                |  |
 | 16 Gauge Wire (Various Colors) |                 |         | [Amazon](https://a.co/d/feJ6wWT)                |  |
 | Female Spade Connector 16-14 AWG |               | 3       | [Amazon](https://a.co/d/7r9CMHN)                |  |
+| Adhesive Silicon Roll         |                 |        | [Amazon](https://a.co/d/0RqzMVF)                 |  |
 
 ---
 
