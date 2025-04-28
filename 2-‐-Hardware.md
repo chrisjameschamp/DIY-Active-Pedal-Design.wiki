@@ -35,6 +35,7 @@ Most components are sourced from [McMaster-Carr](https://www.mcmaster.com/) or A
 | RG178 U.FL MHF1 to SMA Coax Cable | N/A           | 1       | [Amazon](https://a.co/d/cNCmAZx) |  |
 | 2.54mm 0.1" Pitch PCB Mount Screw Terminal Block | N/A | 1  | [Amazon](https://a.co/d/gwZj4TC) |  |
 | IEC Connector with Power Switch | 5428N111 / 5428N118 | 1  | [McMaster - 5428N111](https://www.mcmaster.com/5428N111/) / [McMaster - 5428N118](https://www.mcmaster.com/5428N118/) | Use part number 5428N111 with Power Supply LRS-600-36 and part number 5428N118 with LRS-350-36 |
+| M2.5x0.4 6mm Flat Head Screw  | 91292A010        | 4       | [McMaster](https://www.mcmaster.com/91292A010/) |  |
 | M3x0.5mm Heat Set Insert      | 94180A333        | 17      | [McMaster](https://www.mcmaster.com/94180a333/) |  |
 | M3x0.5 4mm Socket Head Screw    | 91292A109       | 2       | [McMaster](https://www.mcmaster.com/91292A109/) |  |
 | M3x0.5 6mm Socket Head Screw    | 91292A111       | 10       | [McMaster](https://www.mcmaster.com/91292A111/) |  |
@@ -65,7 +66,8 @@ Most components are sourced from [McMaster-Carr](https://www.mcmaster.com/) or A
 | 6 Pin PCIe Extension Cable    |                  | 6       | [Amazon](https://a.co/d/1YUmfAu)                |  |
 | 16 Gauge Wire (Various Colors) |                 |         | [Amazon](https://a.co/d/feJ6wWT)                |  |
 | Female Spade Connector 16-14 AWG |               | 3       | [Amazon](https://a.co/d/7r9CMHN)                |  |
-| Adhesive Silicon Roll         |                 |        | [Amazon](https://a.co/d/0RqzMVF)                 |  |
+| Adhesive Silicon Roll         |                 | 1       | [Amazon](https://a.co/d/0RqzMVF)                 |  |
+| RP-SMA Male Antenna           |                 | 1       | [Amazon](https://a.co/d/crMru0R)                 |  |
 
 ---
 
