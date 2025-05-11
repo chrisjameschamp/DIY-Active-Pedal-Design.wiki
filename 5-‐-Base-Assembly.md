@@ -119,17 +119,43 @@ You can order both boards pre-assembled from [JLCPCB](https://jlcpcb.com), but a
 
 ![B_19](https://github.com/user-attachments/assets/e26735f5-0af3-4bca-aa84-69202fba01c6)
 
-Before proceeding, we need to configure the **DIP switches** to identify which type of pedal you're building: **Throttle**, **Brake**, or **Clutch**.
+Before continuing, you’ll need to set the DIP switches to identify the pedal type: **Throttle**, **Brake**, or **Clutch**.
 
 Locate the **DIP switch** circled in pink in the image below:
 
 ![B_68](https://github.com/user-attachments/assets/4d7a5cc1-2e18-4b67-a931-95a93778644e)
 
-There’s a guide printed on the back of the PCB itself, but for quick reference, here’s a clearer version:
+While there is a diagram printed on the back of the PCB, **the physical orientation of the switch may make that diagram appear flipped** depending on how you're viewing it. To avoid confusion, follow this chart to configure your DIP switches properly:
 
-![image](https://github.com/user-attachments/assets/cf4c8974-0fbc-4ce0-8b5b-58522ad2a2fb)
+| **Pedal Role** | **DIP 1** | **DIP 2** |
+|----------------|-----------|-----------|
+| Clutch         | ON        | ON        |
+| Brake          | OFF       | ON        |
+| Throttle       | ON        | OFF       |
+| None           | OFF       | OFF       |
 
-Set the switches according to the chart to match your desired pedal type.
+Set the switches accordingly **before the PCB is fully installed**, as they will not be accessible after assembly.
+
+> ## ⚠️ STOP! Read Carefully Before Proceeding
+>
+> **You must flash the Control PCB now** — before fully assembling the pedals.
+>
+> Once assembled, the buttons on the control board will no longer be accessible without disassembly.
+>
+> ---
+>
+> To flash the PCB:
+>
+> 1. Open [Gilphilbert's firmware flasher](https://gilphilbert.github.io/pedal-flasher/)
+> 2. Before connecting the board, **click "Connect"** to see which ports are currently in use.
+> 3. While holding the **BOOT** (or **FLASH**) button on the PCB, insert the USB cable into the board.
+> 4. Click **"Connect"** again and you should see a new device — **select it**.
+> 5. From the dropdowns:
+>     - **Board type:** `Control Board`
+>     - **Channel:** `Stable`
+>     - **Board:** `PCBA v1.x`
+>
+> Follow the prompts to complete the flashing process. Once complete, you can safely continue with the rest of the assembly.
 
 ---
 
