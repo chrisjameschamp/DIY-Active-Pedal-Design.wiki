@@ -86,3 +86,4 @@ Most components are sourced from [McMaster-Carr](https://www.mcmaster.com/) or A
 | Micro Connector Crimper | Crimping the connectors on the JST connectors | [Amazon](https://a.co/d/2UduHEA) |       |
 | Heat Shrink Tube        | Sealing connected wires                   | [Amazon](https://a.co/d/6q7Hp4a) |           |
 | M5x0.5 Tap              | Taping the base plate and arm bearing tube | [Amazon](https://a.co/d/2d787B4) |          |
+| Blue Loctite |          | Securing the screws into the loadcell. | [Amazon](https://a.co/d/3B1tmcN) |                |
