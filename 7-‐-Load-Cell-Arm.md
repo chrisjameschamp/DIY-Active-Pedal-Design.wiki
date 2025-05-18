@@ -6,7 +6,7 @@ The **Load Cell Arm** consists of just three core components: the two 3D printed
 
 ---
 
-### Step 1: Prep the Load Cell
+### Prep the Load Cell
 
 Start by applying a **small dab of blue Loctite** to the threaded holes of the load cell.  
 The threads on many load cells are loose by default, and Loctite helps prevent the screws from vibrating loose over time.
@@ -17,7 +17,7 @@ The threads on many load cells are loose by default, and Loctite helps prevent t
 
 ---
 
-### Step 2: Attach the Arms
+### Attach the Arms
 
 Attach the two 3D printed arms to either side of the load cell using:
 
@@ -31,7 +31,7 @@ Attach the two 3D printed arms to either side of the load cell using:
 
 ---
 
-### Step 3: Insert Bearings
+### Insert Bearings
 
 Take **4 × [608ZZ Bearings](https://a.co/d/8xCCTFy)** and insert them into the bearing recesses — one on each side of both ends of the arms (4 total).
 
