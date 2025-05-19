@@ -26,7 +26,7 @@ To complete the slider assembly, you'll need the following hardware:
 - 2 × [M5x0.8 16mm Socket Head Screws](https://www.mcmaster.com/91292A126/)
 - 2 × [M4x0.7 14mm Socket Head Screws](https://www.mcmaster.com/91292A038/)
 - 2 × [M4x0.7 30mm Socket Head Screws](https://www.mcmaster.com/91292A130/)
-- 2 × [M4 Standard Nuts](https://www.mcmaster.com/91828A241/)
+- 4 × [M4 Standard Nuts](https://www.mcmaster.com/91828A241/)
 - 2 × [M3x0.5 10mm Flat Head Screws](https://www.mcmaster.com/92125A130/)
 - 1 × [8mm x 40mm Dowel Pin](https://www.mcmaster.com/91585A829/)
 
@@ -52,4 +52,98 @@ Secure each mount using:
 
 ---
 
-More coming soon...
+### Connecting the Load Cell Arm
+
+Start by inserting the **8mm x 40mm dowel pin** into side of one of the slider mounts. This may be a tight fit — a small hammer or mallet can help tap it into place gently.
+
+Next, align the **shorter end of the load cell arm** between the two mounts and carefully push the dowel pin through both bearings. Some force may be required here as well — just ensure the bearings are properly aligned with the holes.
+
+![SL_9](https://github.com/user-attachments/assets/1616d3a0-1427-4012-9927-b0b1df293e3d)
+
+The dowel pin should sit a few millimeters recessed on each side. Try to center it as evenly as possible.
+
+![SL_10](https://github.com/user-attachments/assets/51f971e7-2220-4fd8-8bee-340be2cc5231)
+
+Now insert the remaining **2 × [M4x14mm Socket Head Screws](https://www.mcmaster.com/91292A038/)** into the side mounting holes. Use the last **2 × [M4 Nuts](https://www.mcmaster.com/91828A241/)** and thread them into the recessed nut slots using the screws to pull them up into position.
+
+> You don’t need to overtighten — just make sure they’re firmly seated.
+
+![SL_11](https://github.com/user-attachments/assets/29cd87da-aaef-49c7-ae93-c231b31a1eb4)
+
+---
+
+### Load Cell Wiring
+
+To prevent the load cell wire from flopping around, strengthen it by sliding it into **[1/4\" silicone tubing](https://a.co/d/5qUH8Bg)**. For even more rigidity, **PTFE tubing** is also a good option.
+
+Cut the tubing to match the length of the linear rail:
+
+![SL_12](https://github.com/user-attachments/assets/dd90e2a6-98ce-4317-8892-c0e5edd561a5)
+
+Slide the silicone tubing over the load cell wire. Then, use **heat shrink tubing** to secure it in place — make sure it covers the base of the load cell wiring nut:
+
+![SL_13](https://github.com/user-attachments/assets/70a5d296-c9b3-405a-828d-709a6e541e76)
+
+Next, prep a **[6-pin FPC/FFC PCB Converter Board](https://a.co/d/bPsciNe)**. As always, cover the **bottom** of the PCB with **[Kapton tape](https://a.co/d/9xGHyLZ)** and score the mounting hole with a blade.
+
+![SL_14](https://github.com/user-attachments/assets/0c631cd5-c075-45e8-9ee5-af571dc67a84)
+
+Trim the load cell wire so it's approximately **2 inches (5 cm)** longer than the silicone tubing. Be sure to **separate the shielding wire** from the rest and **cover it with its own piece of heat shrink tubing** to prevent shorts.
+
+> **Note:** The pictures in this guide do not show the shielding covered — I later had to disassemble and redo it after encountering shorting issues.
+
+Wire the load cell to the PCB as follows:
+
+| Pin | Wire   |
+|-----|--------|
+| 1   | Red    |
+| 2   | Black  |
+| 3   | Shield |
+| 4   | Green  |
+| 5   | White  |
+
+Now grab the ribbon cable that’s been trailing along this whole time — it’s finally ready to be used. Tape it down to the side of the **linear actuator** using **Kapton tape**.
+
+> Wipe off excess oil from the linear rail surface to help the tape stick.  
+> If you cover the M2.5 mounting hole with tape, score it with a razor blade so the screw can still pass through later.
+
+Route the ribbon cable **behind the slider base** and around the other side, beneath the slider shield.
+
+![SL_17](https://github.com/user-attachments/assets/cfbfdd07-9498-4318-97f5-58b5001adf6e)
+
+Feed the PCB and load cell wire through the **top of the slider shield**, then mount the PCB to the **slider base** using:
+
+- 2 × [M3x0.5 4mm Socket Head Screws](https://www.mcmaster.com/91292A109/)
+
+![SL_19](https://github.com/user-attachments/assets/47e0b4b8-b506-4788-943c-6af7326a6c59)
+
+Fold the ribbon cable (origami-style) so the contacts are **facing down** and seat it into the socket on the PCB.
+
+![SL_20](https://github.com/user-attachments/assets/23164798-ca5d-4090-a8df-12a1dc9eb2d0)
+
+Secure the folded ribbon cable to the base with additional **Kapton tape**.
+
+---
+
+### Attaching the PCB cover
+
+Now install the **slider PCB cover**, which also locks the load cell wire into position.
+
+This step can be a little fiddly: the cover must press-fit between the **side mount** and the **slider shield**, while also aligning with the **load cell wire** and avoiding pinching any smaller wires.
+
+> Tip: Start by pressing the cover onto the load cell wire, then apply steady pressure to guide it into the shield slot.
+
+Use a flashlight to confirm **no wires are pinched** before securing.
+
+![SL_21](https://github.com/user-attachments/assets/0f50586f-5316-48a4-9110-ec84b02c2f8a)
+
+Secure the cover with:
+
+- 2 × [M3x8mm Flat Head Screws](https://www.mcmaster.com/92125A128/)
+
+![SL_22](https://github.com/user-attachments/assets/ca36d7c7-0731-43a6-bfcd-d13a38d83201)
+
+---
+
+✅ **Rad!** You’re almost done — just a few more steps left!
+
