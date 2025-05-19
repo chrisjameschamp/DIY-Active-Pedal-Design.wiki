@@ -68,6 +68,7 @@ Most components are sourced from [McMaster-Carr](https://www.mcmaster.com/) or A
 | Female Spade Connector 16-14 AWG |               | 3       | [Amazon](https://a.co/d/7r9CMHN)                |  |
 | Adhesive Silicon Roll         |                 | 1       | [Amazon](https://a.co/d/0RqzMVF)                 |  |
 | RP-SMA Male Antenna           |                 | 1       | [Amazon](https://a.co/d/crMru0R)                 |  |
+| 1/8 by 1/4 Silicone Tubing    |                 | 1       | [Amazon](https://a.co/d/5qUH8Bg)                 |  |
 
 ---
 
