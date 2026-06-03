@@ -32,7 +32,7 @@ Secure each side mount from below using 1 x [M3x0.5 16mm Flat Head Screw](https:
 
 > **Note:** The pedal arm has been redesigned for improved stiffness. Use the **V2 Pedal Arm** files for your build, even though some photos below may show the older V1 arm.
 
-![Pedal Arm V1 vs V2 - image placeholder](IMAGE_PLACEHOLDER_PEDAL_ARM_V1_V2)
+![Pedal Arm V1 vs V2](https://github.com/user-attachments/assets/40f992d8-130d-4aca-82db-f272f771e174)
 
 Prepare the pedal arm for installation.
 
