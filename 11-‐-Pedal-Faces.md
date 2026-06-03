@@ -15,6 +15,11 @@ There are two distinct pedal face shapes and **three different mounting brackets
 
 ## Preparing
 
+For each pedal face assembly, you’ll need:
+
+- 2 x [M5x0.8mm Thin-Profile Hex Nut](https://www.mcmaster.com/90710A037/)
+- 2 x [M5x0.8 12mm Flat Head Screw](https://www.mcmaster.com/92125A210/)
+
 ### The Mounting Bracket
 
 ![PF_3](https://github.com/user-attachments/assets/a59985f3-a43d-414c-9afd-f858471b930c)
@@ -27,7 +32,7 @@ Snap the beauty ring over the bracket. It should fit snugly, but doesn't need to
 
 ![PF_4](https://github.com/user-attachments/assets/950e0702-f341-421b-98e7-c1c8bd74bf00)
 
-Next, insert two [5mm thin hex nuts](https://www.mcmaster.com/90710A037/) into the cutouts on the back of the bracket.  
+Next, insert 2 x [M5x0.8mm Thin-Profile Hex Nut](https://www.mcmaster.com/90710A037/) into the cutouts on the back of the bracket.  
 If they're loose, apply a small dab of **super glue** to hold them in place during assembly.
 
 ---
@@ -49,7 +54,7 @@ Use the ones indicated by the circular recesses:
 
 ### Attaching the Mounting Bracket
 
-Use two [M5x0.8 16mm Flat Head Screws](https://www.mcmaster.com/92125A212/) to attach the **mounting bracket** to the **pedal arm**.
+Use the **pedal arm screws** from the pedal arm assembly to attach the **mounting bracket** to the **pedal arm**.
 
 ![PF_6](https://github.com/user-attachments/assets/434bfd67-8fb4-43c9-85d5-12aac44cd232)
 
@@ -57,7 +62,7 @@ Use two [M5x0.8 16mm Flat Head Screws](https://www.mcmaster.com/92125A212/) to a
 
 ### Attaching the Pedal Face
 
-Then, using two more [M5x0.8 16mm Flat Head Screws](https://www.mcmaster.com/92125A212/), secure the **pedal face** to the **mounting bracket**.
+Then, use 2 x [M5x0.8 12mm Flat Head Screw](https://www.mcmaster.com/92125A210/) to secure the **pedal face** to the **mounting bracket**.
 
 ![PF_7](https://github.com/user-attachments/assets/81570778-cda1-48d5-a639-d77a54c84e50)
 

@@ -4,11 +4,24 @@
 
 The servo motor comes with pre-attached headers to accommodate included cables, which is great — if you didn’t care about space efficiency. Since we do, we’ll be modifying the servo by removing the unused headers and adding only the cables we need, routed in a more compact path.
 
+> ⚠️ This modification involves desoldering and soldering directly on the servo PCB. It can permanently damage the servo, lift PCB pads, or void any warranty if done incorrectly. Only proceed if you are comfortable working on small electronics.
+
+For this section, you’ll need:
+
+- Soldering iron
+- Solder sucker or other desoldering tool
+- Soldering flux
+- Wire cutter / stripper
+- Step drill bit
+- Hot glue gun
+- JST-XH connector kit
+- 16 AWG wire for power leads
+
 ![S_01](https://github.com/user-attachments/assets/f844fa80-1ac5-4a4b-9bf2-b0b3ac76ebb5)
 
 ### Disassembly
 
-Start by removing the **six Phillips head screws** from the rear of the servo motor.
+Start by removing the **6 x Phillips head screw** from the rear of the servo motor.
 
 ![S_02](https://github.com/user-attachments/assets/1defeb7f-806d-4b3e-a4e8-83fed1e5e33d)
 
@@ -18,7 +31,7 @@ There’s also a sticker on the internal header cover that may stick to the rear
 
 ![S_03](https://github.com/user-attachments/assets/87aded18-579e-41df-90ad-5acb7fac0ae3)
 
-With the rear housing removed, you’ll find **two more Phillips head screws** securing the rear PCB (circled in pink above). Go ahead and remove those.
+With the rear housing removed, you’ll find **2 x Phillips head screw** securing the rear PCB (circled in pink above). Go ahead and remove those.
 
 ![S_04](https://github.com/user-attachments/assets/ad7f8c66-59fc-41bf-8f83-f0f4e3abd95b)
 
@@ -72,6 +85,8 @@ Hold each wire in place, ensure no stray strands are sticking out, and solder fr
 - Gray – Dir+  
 - Purple – Dir-
 
+> This is the **servo-side** pinout. The connector order may differ on the control PCB, and it will be adapted during the base wiring steps.
+
 ![S_09](https://github.com/user-attachments/assets/c77902c2-f66a-428b-994b-607b44dd739a)
 
 Now drill a hole in the center of the side housing (with the PCB removed). The hole should fit all cables — ½ inch (12.7 mm) works well. A [step drill bit](https://a.co/d/5LvPfa7) makes this easy.
@@ -92,11 +107,11 @@ Now connect the rear PCB to the side PCB. The header pins and notches should ali
 
 ![S_12](https://github.com/user-attachments/assets/426bb357-c483-4d45-81a1-991e5e76ab98)
 
-Reattach the **two PCB screws** and align the housing cover. It should snap back into place using the LED cutouts as guides.
+Reattach the **2 x PCB screw** and align the housing cover. It should snap back into place using the LED cutouts as guides.
 
 ![S_13](https://github.com/user-attachments/assets/1ce28763-07ba-4353-b2c5-f37fc707cbb0)
 
-Finally, reinstall the **rear cover** and fasten the six screws you removed earlier.
+Finally, reinstall the **rear cover** and fasten the **6 x Phillips head screw** you removed earlier.
 
 ---
 
@@ -108,7 +123,7 @@ Finally, reinstall the **rear cover** and fasten the six screws you removed earl
 
 ![S_14](https://github.com/user-attachments/assets/643ce760-b70e-4731-85cc-f554dd6c8e31)
 
-Grab your rail from JLC MC — either [JKK60-5-P-150-A1-F4-M](https://jlcmc.com/product/s/B16/BQD-JKK60/FA-%E7%9B%B4%E7%BA%BF%E8%BF%90%E5%8A%A8%E9%9B%B6%E4%BB%B6-%E9%92%A2%E5%88%B6%E7%9B%B4%E7%BA%BF%E6%A8%A1%E7%BB%84?productModelNumber=JKK60-5-P-150-A1-F4-M) (recommended for brake pedals) or JKK60-10 for throttle/clutch.
+Grab your rail from JLC MC — either [JKK60-5-P-150-A1-F4-M](https://jlcmc.com/product/s/B16/BQD-JKK60/FA-%E7%9B%B4%E7%BA%BF%E8%BF%90%E5%8A%A8%E9%9B%B6%E4%BB%B6-%E9%92%A2%E5%88%B6%E7%9B%B4%E7%BA%BF%E6%A8%A1%E7%BB%84?productModelNumber=JKK60-5-P-150-A1-F4-M) (recommended for brake pedals) or JKK60-10-P-150-A1-F4-M for throttle/clutch.
 
 ![S_15](https://github.com/user-attachments/assets/6b60b829-99c7-4873-81ef-b6b7d318ae19)
 
@@ -116,7 +131,7 @@ Start by loosening the screw on the **coupling** so it can slide off the shaft.
 
 ![S_16](https://github.com/user-attachments/assets/e663712f-0595-4da1-8fd3-8dda7b28f973)
 
-If it gets stuck on the motor adapter bracket, you’ll need to remove that too — there are four screws holding it to the rail.
+If it gets stuck on the motor adapter bracket, you’ll need to remove that too — there are 4 x adapter bracket screw holding it to the rail.
 
 ![S_17](https://github.com/user-attachments/assets/f287a12e-56cf-4b87-97c2-ba799356afe4)
 
@@ -130,7 +145,7 @@ Reattach the adapter bracket to the rail, then slide the servo motor into place.
 
 Check the orientation: the **top of the servo** (with the side PCB housing) should align with the **bottom of the linear rail**.
 
-Secure the servo motor using **four [M4x18 Socket Head Screws](https://www.mcmaster.com/91292A043/)**.
+Secure the servo motor using **4 x [M4x0.7 18mm Socket Head Screw](https://www.mcmaster.com/91292A043/)**.
 
 ![S_20](https://github.com/user-attachments/assets/e079efae-0396-4d44-84c3-0fc4b071ceb0)
 

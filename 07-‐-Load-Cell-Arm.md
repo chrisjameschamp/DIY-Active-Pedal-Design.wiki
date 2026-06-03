@@ -2,13 +2,15 @@
 
 ## Assembly
 
-The **Load Cell Arm** consists of just three core components: the two 3D printed arms and the load cell itself.
+The **Load Cell Arm** consists of three main structural components: the two 3D printed arms and the load cell itself.
 
 ---
 
 ### Prep the Load Cell
 
-Start by applying a **small dab of blue Loctite** to the threaded holes of the load cell.  
+This build uses a [DYLY-107 200KG load cell](https://a.co/d/eEIK39s). A 100KG-200KG load cell can work depending on your preferred force range, but the 200KG version is the highest recommended.
+
+Start by applying a **small dab of blue Loctite** to the M8 screw threads before installation.  
 The threads on many load cells are loose by default, and Loctite helps prevent the screws from vibrating loose over time.
 
 > Blue Loctite is **not permanent** — it holds securely but allows easy removal for maintenance or future redesigns.
@@ -21,7 +23,7 @@ The threads on many load cells are loose by default, and Loctite helps prevent t
 
 Attach the two 3D printed arms to either side of the load cell using:
 
-- 2 × [M8x1.25 18mm Cap Head Screws](https://www.mcmaster.com/91292A080/)
+- 2 x [M8x1.25 18mm Socket Head Cap Screw](https://www.mcmaster.com/91292A080/)
 
 ![LA_3](https://github.com/user-attachments/assets/196a8209-bf8a-4c6e-af69-ba9afac9cd11)
 
@@ -33,7 +35,7 @@ Attach the two 3D printed arms to either side of the load cell using:
 
 ### Insert Bearings
 
-Take **4 × [608ZZ Bearings](https://a.co/d/8xCCTFy)** and insert them into the bearing recesses — one on each side of both ends of the arms (4 total).
+Take **4 x [608ZZ Bearing](https://a.co/d/8xCCTFy)** and insert them into the bearing recesses — 1 on each side of both ends of the arms.
 
 ---
 

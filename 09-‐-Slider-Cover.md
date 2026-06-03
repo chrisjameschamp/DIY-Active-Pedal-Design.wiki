@@ -8,7 +8,7 @@ Now we’re going to add the cover over the slider assembly. This step is import
 
 ### Preparing the Cover
 
-Start by inserting **2 [M3 Heat Set Inserts](https://www.mcmaster.com/94180a333/)** into the recessed holes on the **rear** of the cover.
+Start by inserting **2 x [M3x0.5mm Heat Set Insert](https://www.mcmaster.com/94180a333/)** into the recessed holes on the **rear** of the cover.
 
 ![C_2](https://github.com/user-attachments/assets/6dad693b-2fba-4b41-9e0e-0e7649726727)
 
@@ -42,12 +42,12 @@ Once both cables are safely routed, press and gently wiggle the cover down into 
 ![C_6](https://github.com/user-attachments/assets/24826fc3-85b3-4cef-a67a-55e1a19c233d)
 
 Secure the rear of the cover to the **rear IO bracket** using  
-**2 [M3x16mm Socket Head Screws](https://www.mcmaster.com/91292A115/)**.
+**2 x [M3x0.5 16mm Socket Head Screw](https://www.mcmaster.com/91292A115/)**.
 
 ![C_7](https://github.com/user-attachments/assets/7b70f396-e2c5-4a33-9ca6-4e6ad81d3d7f)
 
 Finally, attach the cover to the **linear rail** using  
-**4 [M2.5x0.45 8mm Socket Head Screws](https://www.mcmaster.com/91292A012/)** — 2 on each side of the cover.
+**4 x [M2.5x0.4 6mm Socket Head Screw](https://www.mcmaster.com/91292A010/)** — 2 on each side of the cover.
 
 ---
 

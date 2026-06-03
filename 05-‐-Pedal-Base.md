@@ -9,16 +9,16 @@ The base assembly consists of three main parts: the **Base Front**, **Base Rear*
 To get started, you'll need a soldering iron — ideally one with a tip designed for heat set inserts like the one shown above. You can purchase a compatible iron [here](https://a.co/d/bx8bIW9), and the M3 heat set insert tip [here](https://www.mcmaster.com/92160A119/). The M3 tip will work for all inserts used in this project.
 
 Required inserts:
-- 2 × [M3 Heat Set Inserts](https://www.mcmaster.com/94180a333/)
-- 2 × [M4 Heat Set Inserts](https://www.mcmaster.com/94180A353/)
-- 1 × [M5 Heat Set Insert](https://www.mcmaster.com/94180A363/)
+- 2 x [M3x0.5mm Heat Set Insert](https://www.mcmaster.com/94180a333/)
+- 2 x [M4x0.7mm Heat Set Insert](https://www.mcmaster.com/94180A353/)
+- 1 x [M5x0.8mm Heat Set Insert](https://www.mcmaster.com/94180A363/)
 
 ![B_7](https://github.com/user-attachments/assets/e276d69f-90f0-4063-9cc0-336c11e69ea8)
 
 On the **Base Rear**:
-- Insert **2 M3** inserts (circled in pink)
-- Insert **2 M4** inserts (yellow)
-- Insert **1 M5** insert (green)
+- Insert **2 x M3x0.5mm Heat Set Insert** (circled in pink)
+- Insert **2 x M4x0.7mm Heat Set Insert** (yellow)
+- Insert **1 x M5x0.8mm Heat Set Insert** (green)
 - **Do not** insert anything into the red-circled holes — they will be used later
 
 ---
@@ -55,9 +55,9 @@ Align the **PCB Cover** into its cutout on the **Base Rear**. It may require gen
 ![B_9](https://github.com/user-attachments/assets/d6c694ed-4cd6-4f71-b80e-337cd1b5c5cd)
 
 Install the following:
-- 2 × [M3x8mm Flat Head Screws](https://www.mcmaster.com/91292A112/)
-- 2 × [M4x10mm Flat Head Screws](https://www.mcmaster.com/92125A190/)
-- 1 × [M5x10mm Flat Head Screw](https://www.mcmaster.com/92125A208/)
+- 2 x [M3x0.5 8mm Flat Head Screw](https://www.mcmaster.com/92125A128/)
+- 2 x [M4x0.7 10mm Flat Head Screw](https://www.mcmaster.com/92125A190/)
+- 1 x [M5x0.8 10mm Flat Head Screw](https://www.mcmaster.com/92125A208/)
 
 ![B_10](https://github.com/user-attachments/assets/614f576b-63c0-4a16-ba73-37ec3e51b1d7)
 
@@ -74,8 +74,8 @@ Flip the assembly over — it should look like this:
 Grab both the **Base Rear (with PCB Cover)** and **Base Front**.
 
 Use:
-- 2 × [M5x18mm Socket Cap Screws](https://www.mcmaster.com/91292A127/)
-- 2 × [M5 Hex Nuts](https://www.mcmaster.com/91828A241/)
+- 2 x [M5x0.8 18mm Socket Head Screw](https://www.mcmaster.com/91292A127/)
+- 2 x [M5x0.8mm Standard Nut](https://www.mcmaster.com/91828A241/)
 
 > **Warning:** Some CAD files show nylon lock nuts. These create too much friction and can damage the part — use regular nuts only.
 
@@ -91,18 +91,18 @@ Once the nut is seated properly, you should be able to tighten the screw without
 
 ---
 
-### More Heat Set Inserts
+### Additional Inserts
 
 ![B_16](https://github.com/user-attachments/assets/275e0254-e940-4dcf-ac1f-27afac891429)
 
 Install:
-- 12 × [M4 Heat Set Inserts](https://www.mcmaster.com/94180A353/) around the edge of the base
+- 12 x [M4x0.7mm Heat Set Insert](https://www.mcmaster.com/94180A353/) around the edge of the base
 - Leave the 4 **central** holes empty for now
 
 ![B_17](https://github.com/user-attachments/assets/2535e3f8-67e2-4c53-9997-82e30a94f063)
 
 Then add:
-- 3 × [M3 Heat Set Inserts](https://www.mcmaster.com/94180a333/) into the three holes on the back of the **Base Rear**
+- 3 x [M3x0.5mm Heat Set Insert](https://www.mcmaster.com/94180a333/) into the three holes on the back of the **Base Rear**
 
 ![B_18](https://github.com/user-attachments/assets/260f2d0a-59ce-41ab-9521-a28559145472)
 
@@ -159,18 +159,18 @@ Set the switches accordingly **before the PCB is fully installed**, as they will
 
 ---
 
-From the [Servo Motor & Rail Assembly guide](https://github.com/chrisjameschamp/DIY-Active-Pedal-Design/wiki/4-%E2%80%90-Servo-Motor-&-Rail-Assembly), you’ll already have used some parts from this [JST-XH Connector Kit](https://a.co/d/135aogA). For this step, you’ll need:
+From the [Servo Motor & Linear Rail guide](https://github.com/chrisjameschamp/DIY-Active-Pedal-Design/wiki/04-%E2%80%90-Servo-Motor-&-Linear-Rail), you’ll already have used some parts from this [JST-XH Connector Kit](https://a.co/d/135aogA). For this step, you’ll need:
 
-- 3 × 2-pin headers  
-- 1 × 3-pin header  
-- 1 × 4-pin header  
-- 1 × 5-pin header  
+- 3 x 2-pin JST-XH Header  
+- 1 x 3-pin JST-XH Header  
+- 1 x 4-pin JST-XH Header  
+- 1 x 5-pin JST-XH Header  
 
 All of these are included in the kit above.
 
 ![B_20](https://github.com/user-attachments/assets/f4d8c227-48c6-4b40-8096-d10653cc4e54)
 
-Next, grab the Control PCB, a [12" (30cm) coax cable](https://a.co/d/1Ux7UWo), 3 × [M3x6mm Cap Head Screws](https://www.mcmaster.com/91292A111/), and some [Kapton tape](https://a.co/d/9xGHyLZ).
+Next, grab the Control PCB, a [12" (30cm) coax cable](https://a.co/d/1Ux7UWo), 3 x [M3x0.5 6mm Socket Head Screw](https://www.mcmaster.com/91292A111/), and some [Kapton tape](https://a.co/d/9xGHyLZ).
 
 Apply Kapton tape to the underside of the control board, fully covering any exposed pins or traces.
 
@@ -180,6 +180,8 @@ Apply Kapton tape to the underside of the control board, fully covering any expo
 
 Repeat this step for the Power PCB. You can set the Power PCB aside for now — we’ll return to it shortly.
 
+If your Power PCB does not already have the **2-pin 0.1" pitch screw terminal block** installed, solder it now. This is where the servo motor power leads will attach later.
+
 > Tip: If the tape covers any mounting holes, you can gently score it with a razor blade to allow screws to pass through cleanly.
 
 ---
@@ -188,7 +190,7 @@ Repeat this step for the Power PCB. You can set the Power PCB aside for now — 
 
 Insert the Control PCB into the center cavity of the **Base Rear**, with the Kapton-insulated side facing down.
 
-Secure the board using 3 × [M3x6mm Cap Head Screws](https://www.mcmaster.com/91292A111/).
+Secure the board using 3 x [M3x0.5 6mm Socket Head Screw](https://www.mcmaster.com/91292A111/).
 
 ![B_22](https://github.com/user-attachments/assets/0f1c0a58-a867-4c1b-92ec-4f4eb34b2f81)
 
@@ -224,7 +226,7 @@ Attach them to the screw terminal block on the Power PCB — red to **V+**, blac
 
 ![B_29](https://github.com/user-attachments/assets/ebd49f8d-db63-41ed-bb96-dcf5d0481822)
 
-Secure the Power PCB into the rear cavity using 3 × [M3x6mm Cap Head Screws](https://www.mcmaster.com/91292A111/).
+Secure the Power PCB into the rear cavity using 3 x [M3x0.5 6mm Socket Head Screw](https://www.mcmaster.com/91292A111/).
 
 Grab a [6-pin FFC Converter Board](https://a.co/d/bPsciNe) and a 6-pin ribbon cable.
 
@@ -273,7 +275,7 @@ Feed the ribbon cable through this slot so that it exits cleanly into the adjace
 Gently move the power and ground servo motor wires aside, and place the ribbon cable PCB into position.  
 Use the cutout in the base assembly as a guide and visually confirm alignment with the mounting holes before securing.
 
-Attach the board using 2 × [M3x6mm Cap Head Screws](https://www.mcmaster.com/91292A111/).
+Attach the board using 2 x [M3x0.5 6mm Socket Head Screw](https://www.mcmaster.com/91292A111/).
 
 ![B_36](https://github.com/user-attachments/assets/01f42548-68aa-4447-af3e-e6f4cf84d1f8)
 
@@ -337,7 +339,7 @@ Carefully score the outer rubber sleeve with a **razor blade**, then peel it bac
 
 Feed the **USB-C extension cable** through the slot in the **Rear IO Bracket**.
 
-Use a [6-Pin PCIe Extension Cable](https://a.co/d/1YUmfAu). Each will be cut and wired into the PSU.
+Use a [6-Pin PCIe Extension Cable](https://a.co/d/1YUmfAu). This will be cut and wired into the rear IO bracket as the pedal-side power input.
 
 1. Cut the cable about **75% down the male side**, keeping the **female end** for wiring.
 2. Save the male ends for use later.
@@ -395,7 +397,7 @@ The power cable should be flexible enough to loop around inside the enclosure, a
 
 ![B_54](https://github.com/user-attachments/assets/c732c559-7858-4dbc-b942-f4e462ebc179)
 
-Secure the Rear IO Bracket with **2 × [M3x20mm Cap Head Screws](https://www.mcmaster.com/91292A123/)**.
+Secure the Rear IO Bracket with **2 x [M3x0.5 20mm Socket Head Screw](https://www.mcmaster.com/91292A123/)**.
 
 ![B_55](https://github.com/user-attachments/assets/9d9510c1-49f4-4d5f-a6bd-5ff44e94f181)
 
@@ -417,7 +419,7 @@ After plugging it in, **coil the USB cable** neatly and tuck it between the capa
 If you are using a **machined base plate**, skip this first step.  
 If you are using a **3D printed base plate**, you need to insert:
 
-- **4 × M5 Standard Nuts** into the hex cutouts in the base assembly.
+- **4 x M5x0.8mm Standard Nut** into the hex cutouts in the base assembly.
 
 ![B_58](https://github.com/user-attachments/assets/e0c61d82-7801-4e1a-a511-fcb1bdbcba4e)
 
@@ -434,7 +436,7 @@ Make sure the **countersinks** are facing upward.
 
 Install:
 
-- **12 × [M4x16mm Flat Head Screws](https://www.mcmaster.com/92125A196/)**
+- **12 x [M4x0.7 16mm Flat Head Screw](https://www.mcmaster.com/92125A196/)**
 
 Tighten them in a **clockwise pattern**, starting at the center and working outward.
 
@@ -467,18 +469,18 @@ Depending on your base plate:
 
 | Base Plate Type    | Screw Size | Notes |
 |--------------------|------------|-------|
-| Machined Plate      | [M5x35mm Cap Head Screws](https://www.mcmaster.com/91292A193/) | |
-| 3D Printed Plate (with nuts) | [M5x30mm Cap Head Screws](https://www.mcmaster.com/91292A192/) | |
+| Machined Plate      | [M5x0.8 35mm Socket Head Screw](https://www.mcmaster.com/91292A193/) | |
+| 3D Printed Plate (with nuts) | [M5x0.8 30mm Socket Head Screw](https://www.mcmaster.com/91292A192/) | |
 
 You will also need:
 
-- **8 × [M5 Undersized Washers](https://www.mcmaster.com/98689A114/)** (2 washers per screw)
+- **8 x [M5 Undersized Washer](https://www.mcmaster.com/98689A114/)** (2 washers per screw)
 
 The washers ensure the screws tighten to the correct depth without damaging the part.
 
 Insert:
 
-- 1 × Screw + 2 Washers into each linear rail mounting hole
+- 1 x Socket Head Screw + 2 x M5 Undersized Washer into each linear rail mounting hole
 - Tighten firmly, but **do not over-torque**.
 
 ![B_63](https://github.com/user-attachments/assets/47e7176c-42af-4c4b-beb2-725dce643fcb)
@@ -490,13 +492,13 @@ Insert:
 Now we can install the **Rear Cover** onto the back of the **Base Assembly**.
 
 You will need:
-- 2 × [M3 Heat Set Inserts](https://www.mcmaster.com/94180a333/)
-- 2 × [M3x16mm Cap Head Screws](https://www.mcmaster.com/91292A115/)
-- 1 × [M3x30mm Cap Head Screw](https://www.mcmaster.com/91292A022/)
+- 2 x [M3x0.5mm Heat Set Insert](https://www.mcmaster.com/94180a333/)
+- 2 x [M3x0.5 16mm Socket Head Screw](https://www.mcmaster.com/91292A115/)
+- 1 x [M3x0.5 30mm Socket Head Screw](https://www.mcmaster.com/91292A022/)
 
 ![B_65](https://github.com/user-attachments/assets/d42d63dd-db05-4292-a1a5-8b9c5a24d572)
 
-First, insert the two **M3 Heat Set Inserts** into the yellow-circled holes on the **Rear IO Bracket**.
+First, insert the **2 x M3x0.5mm Heat Set Insert** into the yellow-circled holes on the **Rear IO Bracket**.
 
 ![B_66](https://github.com/user-attachments/assets/a1c67569-995f-440c-8d36-d8a2090358b5)
 
@@ -505,8 +507,8 @@ Next, slot the **Rear Cover** over the PCIe connector and position it so that it
 ![B_64](https://github.com/user-attachments/assets/0bd26569-702e-4a72-9b1b-d1327e6baf34)
 
 Secure the Rear Cover using:
-- 2 × [M3x16mm Cap Head Screws](https://www.mcmaster.com/91292A115/) (top screw positions — into the new heat set inserts)
-- 1 × [M3x30mm Cap Head Screw](https://www.mcmaster.com/91292A022/) (bottom center position)
+- 2 x [M3x0.5 16mm Socket Head Screw](https://www.mcmaster.com/91292A115/) (top screw positions — into the new heat set inserts)
+- 1 x [M3x0.5 30mm Socket Head Screw](https://www.mcmaster.com/91292A022/) (bottom center position)
 
 ![B_67](https://github.com/user-attachments/assets/1a951275-2d0c-49d8-87eb-ad42701e1948)
 
