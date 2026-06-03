@@ -1,5 +1,3 @@
-# DIY Active Pedal Build Wiki
-
 Welcome to the documentation wiki for the DIY Active Pedal project.
 
 This wiki covers the build process for the DIY Active Pedal design, including print settings, hardware sourcing, power supply assembly, servo modification, electronics installation, and final mechanical assembly.
