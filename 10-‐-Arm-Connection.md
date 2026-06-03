@@ -1,4 +1,4 @@
-![AA_1](https://github.com/user-attachments/assets/68e3d940-f891-4b87-8d13-6315982d3524)
+![AA_1](https://github.com/user-attachments/assets/4671860e-5280-4a2a-a0c9-9bec0594e7f5)
 
 ## Gathering the Hardware
 
@@ -27,7 +27,7 @@ Align the **load cell arm** into the slot in the **pedal arm assembly**. Center 
 
 > **Fit note:** You may need to carefully drill the hole in the load cell arm so the spacer can pass through the bearings. The spacer should still fit firmly and snugly in the pedal arm assembly.
 
-![AA_3](https://github.com/user-attachments/assets/837061e6-3ea8-4706-a14e-ea07073c77cf)
+![AA_3](https://github.com/user-attachments/assets/50dce265-5a50-4265-9cab-95bb162000c7)
 
 Press the **tapped spacer** through the pedal arm assembly and through the bearings in the load cell arm. Center the spacer in the pedal arm assembly.
 
